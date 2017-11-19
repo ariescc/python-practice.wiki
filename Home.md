@@ -1,1 +1,1 @@
-Welcome to the python-practice wiki!
+http://www.waditu.cn/
